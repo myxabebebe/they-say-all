@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>They All Say</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        img {
+            max-width: 90vw;
+            max-height: 90vh;
+            display: block;
+            user-select: none;
+        }
+        .bottom-image {
+            position: relative;
+            z-index: 1;
+        }
+        .top-image {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+ <!--Tы посмотри, тут всё намного проще. Вы уже знаете и первое и второе. Третьего не дано, вроде. Почему тебе вообще не лень страдать этой хуйней? Неужели какой то школьник смог заинтересовать вас? Я буду оправдывать ожидания. thank you -->
+        <img src="DOTHATDOTHAT.png" class="bottom-image" alt="">
+        <img src="HelloMyDear.png" class="top-image" alt="">
+    </div>
+
+</body>
+</html>
+

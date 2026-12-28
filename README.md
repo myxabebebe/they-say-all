@@ -1,2 +1,2 @@
 # they-say-all
-hello, my dear. I want help you
+hello, my dear. I want Тo help you
